@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.sec-1-container {
+  width: 1440px;
+  height: 1007px;
+  left: 0;
+  right: 0;
+  top: 98px;
+  margin: 0 auto;
+  color: #fff;
+  background-image: url("../../assets/Radon\ media\ billboard\ web\ 1.png");
+}
+
+.img {
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  top: 136px;
+  left: 73px;
+}
+
+.p-1 {
+  display: inline-block;
+  position: absolute;
+  width: 378px;
+  height: 38px;
+  top: 134px;
+  left: 110px;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 150%;
+  letter-spacing: -4%;
+}
+
+h1 {
+  width: 855px;
+  height: 146px;
+  position: absolute;
+  top: 187px;
+  left: 71px;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 70px;
+  line-height: 105%;
+  letter-spacing: -4%;
+}
+
+.p-2 {
+  width: 358px;
+  height: 209px;
+  position: absolute;
+  top: 737px;
+  left: 71px;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: -4%;
+}
+
+.btn-1 {
+  width: 360px;
+  height: 58px;
+  position: absolute;
+  top: 903px;
+  left: 71px;
+  gap: 10px;
+  padding: 10px;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: -4%;
+  background-color: #cf0000;
+  color: #fff;
+}
+
+.btn-2 {
+  width: 360px;
+  height: 58px;
+  position: absolute;
+  top: 903px;
+  left: 468px;
+  gap: 10px;
+  padding: 10px;
+  border-width: 0.5px;
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: -2%;
+}

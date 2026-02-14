@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.createaccount-container {
+  width: 1400px;
+  height: 1024px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.createaccount-container img {
+  width: 630px;
+}
+
+.createaccount-container .content {
+  position: absolute;
+  height: 1024px;
+  width: 686px;
+  left: 657px;
+  top: 0;
+}
+
+.createaccount-container .content img {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 0;
+  top: 66px;
+}
+
+.createaccount-container .content .below {
+  width: 422px;
+  height: 710px;
+  position: absolute;
+  top: 154px;
+  left: 132px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.createaccount-container .content .below .header {
+  width: 373px;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 auto;
+}
+
+.createaccount-container .content .below .header h6 {
+  width: 331px;
+  height: 36px;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 24px;
+  line-height: 150%;
+  letter-spacing: -3%;
+  text-align: center;
+}
+
+.createaccount-container .content .below .header p {
+  width: 365px;
+  height: 24px;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  text-align: center;
+}
+
+.createaccount-container .content .below .form {
+  height: 417px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.createaccount-container .content .below form .d {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  height: 82px;
+}
+
+.createaccount-container .content .below form .d h6 {
+  width: 422px;
+  height: 24px;
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -1%;
+}
+
+.createaccount-container .content .below form .d input {
+  width: 422px;
+  height: 50px;
+  border-radius: 10px;
+  border: 0.5px solid #0000001e;
+  padding: 10px;
+  outline: none;
+}
+
+.createaccount-container .content .below .p-2 {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  height: 24px;
+  line-height: 150%;
+  letter-spacing: -1%;
+  text-align: center;
+}
+
+.createaccount-container .content .below .p-2 span {
+  color: #c4891b;
+  text-decoration: underline;
+}
+
+.createaccount-container .content .below button {
+  height: 58px;
+  padding: 10px;
+  border-radius: 14px;
+  color: #fff;
+  background-color: #3f18a4;
+}
+
+.createaccount-container .content .below .footer {
+  display: flex;
+  width: 240px;
+  height: 19px;
+  gap: 2px;
+  margin: 0 auto;
+}
+
+.createaccount-container .content .below .footer a {
+  text-decoration: none;
+}
+
+

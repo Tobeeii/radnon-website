@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.sec-2-container {
+  position: absolute;
+  left: 0;
+  right: 0;
+
+  width: 1929px;
+  height: 136px;
+  top: 1137px;
+  left: -245px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+h6 {
+  height: 24px;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.logo {
+  width: 1929px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 84px;
+}
+
+.logos {
+  width: 175px;
+  height: 40px;
+}
+
+.logo-7 {
+  width: 72px;
+  height: 40px;
+}
+
+.logo-1 {
+  width: 105px;
+  height: 40px;
+}
+
+.logo-2{
+  width: 220px;
+height: 40px;
+}
+
+.logo-3{
+  width: 169px;
+height: 42px;
+}
+
+.logo-4{
+  width: 220px;
+height: 40px;
+} 
+
+.logo-5{
+  width: 80px;
+height: 80px;
+} 
+
+
+
+

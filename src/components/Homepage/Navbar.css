@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.nav-container {
+  max-width: 1440px;
+  height: 98px;
+  margin: 0 auto;
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  z-index: 100;
+}
+
+nav {
+  width: 1248px;
+  height: 60px;
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  top: 19px;
+  left: 96px;
+  
+}
+
+
+.middle {
+  width: 400px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.middle a {
+  text-decoration: none;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: -1%;
+  color: #787878;
+}
+
+.right {
+  width: 347px;
+  height: 58px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.right .login {
+  width: 126px;
+  height: 58px;
+  border-radius: 15px;
+  padding-top: 10px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+  padding-left: 40px;
+  border: none;
+}
+
+.right .create-account {
+  width: 205px;
+  height: 58px;
+  padding-top: 10px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+  padding-left: 40px;
+  background-color: #cf0000;
+  color: #fff;
+  border: none;
+}
